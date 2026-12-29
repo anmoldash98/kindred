@@ -1,0 +1,41 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Chen;Sarah;;;
+FN:Sarah Chen
+BDAY:--1014
+item1.X-ABDATE:--0522
+item1.X-ABLabel:Anniversary
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+N:Johnson;Mike;;;
+FN:Mike Johnson
+BDAY:1992-08-12
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+N:Rivera;Avery;;;
+FN:Avery Rivera
+BDAY:--0810
+item1.X-ABDATE:--0903
+item1.X-ABLabel:Met
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+N:Okafor;Nia;;;
+FN:Nia Okafor
+BDAY:2000-02-29
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+N:Park;Theo;;;
+FN:Theo Park
+BDAY:--1231
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+N:Singh;Priya;;;
+FN:Priya Singh
+item1.X-ABDATE:--0815
+item1.X-ABLabel:Wedding Anniversary
+END:VCARD

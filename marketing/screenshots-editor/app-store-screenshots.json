@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 2,
+  "appName": "Kindred",
+  "themeId": "kindred-paper",
+  "connectedCanvas": true,
+  "locales": ["en"],
+  "locale": "en",
+  "device": "iphone",
+  "orientation": "portrait",
+  "appIcon": "/app-icon.png",
+  "slidesByDevice": {
+    "iphone": [
+      {
+        "id": "kindred_1",
+        "layout": "device-bottom",
+        "label": {
+          "en": "KINDRED"
+        },
+        "headline": {
+          "en": "Remember every\nbirthday & date."
+        },
+        "screenshot": "/screenshots/home-light.png"
+      },
+      {
+        "id": "kindred_2",
+        "layout": "device-bottom",
+        "label": {
+          "en": "BIRTHDAYS & ANNIVERSARIES"
+        },
+        "headline": {
+          "en": "Every milestone,\nsynced with Contacts."
+        },
+        "screenshot": "/screenshots/person-light.png"
+      },
+      {
+        "id": "kindred_3",
+        "layout": "device-bottom",
+        "label": {
+          "en": "TIMELY REMINDERS"
+        },
+        "headline": {
+          "en": "Nudges ahead of time.\nOne-tap wishes."
+        },
+        "screenshot": "/screenshots/settings-light.png"
+      },
+      {
+        "id": "kindred_4",
+        "layout": "two-devices",
+        "label": {
+          "en": "FREE & PRIVATE"
+        },
+        "headline": {
+          "en": "Unlimited dates.\nStays on your iPhone."
+        },
+        "screenshot": "/screenshots/home-light.png",
+        "screenshotSecondary": "/screenshots/home-dark.png",
+        "inverted": true
+      }
+    ]
+  }
+}
